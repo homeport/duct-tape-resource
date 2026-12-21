@@ -6,7 +6,7 @@ require (
 	github.com/gonvenience/bunt v1.4.3
 	github.com/gonvenience/neat v1.4.0
 	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.46.0
 )
 
 require (
