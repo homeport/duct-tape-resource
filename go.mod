@@ -5,7 +5,7 @@ go 1.26.7
 require (
 	github.com/gonvenience/bunt v1.4.3
 	github.com/gonvenience/neat v1.4.0
-	github.com/onsi/ginkgo/v2 v2.39.0
+	github.com/onsi/ginkgo/v2 v2.39.1
 	github.com/onsi/gomega v1.47.1
 )
 
